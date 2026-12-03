@@ -1,0 +1,21 @@
+{
+  "version": "f0810fbe38ab",
+  "generated": "2026-12-03T16:19:15.524336+00:00",
+  "targets": {
+    "RS41": {
+      "file": "rs41.bin",
+      "size": 51052,
+      "sha256": "8511354ead924f661b778cfa72b87946ab3e9a33060eea59b8d9e674b4e9dfb7"
+    },
+    "RS41_RSM4x4": {
+      "file": "rs41-rsm4x4.bin",
+      "size": 55264,
+      "sha256": "58a8afa2c75c256c92fcd724417f488ec392b9abf82f17ded8dda7b45ef96b1c"
+    },
+    "DFM17": {
+      "file": "dfm17.bin",
+      "size": 53940,
+      "sha256": "9cd91aeacd623c862840e84b9d0ae1714d3dde3e98d02324aa3cc4002131b404"
+    }
+  }
+}
